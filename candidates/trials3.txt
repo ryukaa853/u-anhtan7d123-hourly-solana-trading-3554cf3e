@@ -1,0 +1,28 @@
+dynamics persist,revert= (0.25, 0.0)
+ bh-plus            meanPnL=   484.5 meanExcess=   251.6 winAvg=0.50 dd=0.074 tr=44
+ bh-plus-r4         meanPnL=   462.2 meanExcess=   229.4 winAvg=0.48 dd=0.076 tr=62
+ bh-plus-dead3      meanPnL=   481.4 meanExcess=   248.5 winAvg=0.50 dd=0.075 tr=36
+ bh-plus-emin15     meanPnL=   472.8 meanExcess=   239.9 winAvg=0.49 dd=0.076 tr=43
+ bh-plus-base80     meanPnL=   487.9 meanExcess=   255.1 winAvg=0.50 dd=0.073 tr=44
+ convex-equal       meanPnL=   473.2 meanExcess=   240.3 winAvg=0.48 dd=0.066 tr=62
+dynamics persist,revert= (0.0, 0.0)
+ bh-plus            meanPnL=   242.4 meanExcess=   169.6 winAvg=0.51 dd=0.067 tr=42
+ bh-plus-r4         meanPnL=   228.2 meanExcess=   155.3 winAvg=0.50 dd=0.067 tr=59
+ bh-plus-dead3      meanPnL=   241.6 meanExcess=   168.7 winAvg=0.52 dd=0.066 tr=33
+ bh-plus-emin15     meanPnL=   238.2 meanExcess=   165.4 winAvg=0.52 dd=0.067 tr=41
+ bh-plus-base80     meanPnL=   246.1 meanExcess=   173.2 winAvg=0.51 dd=0.065 tr=42
+ convex-equal       meanPnL=   246.3 meanExcess=   173.4 winAvg=0.51 dd=0.058 tr=60
+dynamics persist,revert= (0.0, 0.03)
+ bh-plus            meanPnL=  -102.2 meanExcess=  -128.9 winAvg=0.31 dd=0.069 tr=43
+ bh-plus-r4         meanPnL=  -114.5 meanExcess=  -141.2 winAvg=0.30 dd=0.069 tr=61
+ bh-plus-dead3      meanPnL=   -98.8 meanExcess=  -125.5 winAvg=0.33 dd=0.069 tr=35
+ bh-plus-emin15     meanPnL=  -103.0 meanExcess=  -129.7 winAvg=0.31 dd=0.069 tr=43
+ bh-plus-base80     meanPnL=  -102.6 meanExcess=  -129.4 winAvg=0.32 dd=0.068 tr=44
+ convex-equal       meanPnL=   -84.7 meanExcess=  -111.4 winAvg=0.37 dd=0.061 tr=64
+dynamics persist,revert= (0.45, 0.0)
+ bh-plus            meanPnL=   846.2 meanExcess=   153.7 winAvg=0.47 dd=0.089 tr=46
+ bh-plus-r4         meanPnL=   872.5 meanExcess=   180.1 winAvg=0.47 dd=0.089 tr=64
+ bh-plus-dead3      meanPnL=   843.7 meanExcess=   151.2 winAvg=0.47 dd=0.089 tr=39
+ bh-plus-emin15     meanPnL=   837.6 meanExcess=   145.1 winAvg=0.47 dd=0.091 tr=46
+ bh-plus-base80     meanPnL=   845.6 meanExcess=   153.1 winAvg=0.47 dd=0.088 tr=46
+ convex-equal       meanPnL=   847.1 meanExcess=   154.6 winAvg=0.48 dd=0.079 tr=63

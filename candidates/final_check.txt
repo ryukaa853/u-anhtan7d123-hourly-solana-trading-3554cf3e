@@ -1,0 +1,15 @@
+momentum
+ drift-0.0015/h pnl-466 excess871 beatBH0.79 maxDD0.088 trades36 p10-1172 p90555
+ drift+0.0000/h pnl281 excess30 beatBH0.40 maxDD0.074 trades41 p10-862 p901883
+ drift+0.0015/h pnl1651 excess-309 beatBH0.21 maxDD0.059 trades43 p10-207 p903695
+ mean pnl489 excess198
+no-momentum
+ drift-0.0015/h pnl-516 excess582 beatBH0.78 maxDD0.079 trades34 p10-1005 p90109
+ drift+0.0000/h pnl130 excess140 beatBH0.52 maxDD0.066 trades37 p10-760 p901545
+ drift+0.0015/h pnl1096 excess-206 beatBH0.21 maxDD0.053 trades40 p10-376 p902903
+ mean pnl237 excess172
+mean-reverting
+ drift-0.0015/h pnl-392 excess45 beatBH0.53 maxDD0.075 trades39 p10-827 p90165
+ drift+0.0000/h pnl-144 excess-129 beatBH0.31 maxDD0.068 trades38 p10-735 p90502
+ drift+0.0015/h pnl251 excess-238 beatBH0.20 maxDD0.062 trades38 p10-431 p901004
+ mean pnl-95 excess-107
